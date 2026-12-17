@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 108 108" role="img" aria-labelledby="title">
+<title id="title">Ícone do aplicativo Água da Letícia</title>
+<rect width="108" height="108" rx="20" fill="#CFF1FF"/>
+<path d="M54 15C45 30 28 43 28 62a26 26 0 0 0 52 0C80 43 63 30 54 15z" fill="#169BE8"/>
+<path d="M54 27C47 39 38 48 38 61a16 16 0 0 0 32 0c0-13-9-22-16-34z" fill="#8FE1FF"/>
+<path d="M48 43c-3 4-5 8-5 12a5 5 0 0 0 10 0c0-4-2-8-5-12z" fill="#fff"/>
+<circle cx="40" cy="65" r="3" fill="#FF72B0"/><circle cx="68" cy="65" r="3" fill="#FF72B0"/>
+</svg>
